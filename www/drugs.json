@@ -1,0 +1,736 @@
+[
+ {
+  "name": "アスベリンシロップ0.5%",
+  "active": "チペピジンヒベンズ酸塩",
+  "form": "シロップ",
+  "concentration": "0.5%（5mg/mL）",
+  "mg_per_ml": 5,
+  "rule_type": "age",
+  "age_rules": [
+   {
+    "min": 0,
+    "max": 1,
+    "mg_min": 5,
+    "mg_max": 20,
+    "form_min": 1,
+    "form_max": 4,
+    "form_unit": "mL",
+    "frequency": 3
+   },
+   {
+    "min": 1,
+    "max": 3,
+    "mg_min": 10,
+    "mg_max": 25,
+    "form_min": 2,
+    "form_max": 5,
+    "form_unit": "mL",
+    "frequency": 3
+   },
+   {
+    "min": 3,
+    "max": 6,
+    "mg_min": 15,
+    "mg_max": 40,
+    "form_min": 3,
+    "form_max": 8,
+    "form_unit": "mL",
+    "frequency": 3
+   }
+  ],
+  "frequency": "1日3回",
+  "note": "添付文書の年齢区分（チペピジンクエン酸塩としての1日量を3回に分割）。6歳以上は添付文書に小児用量の記載がないため対象範囲外。製剤量は添付文書の1日量剤形換算表による。",
+  "source": "アスベリン添付文書（ニプロ、2025年4月版）／ユーザー定義 2026-12-06"
+ },
+ {
+  "name": "アスベリンドライシロップ2%",
+  "active": "チペピジンヒベンズ酸塩",
+  "form": "ドライシロップ",
+  "concentration": "2%（20mg/g）",
+  "mg_per_g": 20,
+  "rule_type": "age",
+  "age_rules": [
+   {
+    "min": 0,
+    "max": 1,
+    "mg_min": 5,
+    "mg_max": 20,
+    "form_min": 0.25,
+    "form_max": 1,
+    "form_unit": "g",
+    "frequency": 3
+   },
+   {
+    "min": 1,
+    "max": 3,
+    "mg_min": 10,
+    "mg_max": 25,
+    "form_min": 0.5,
+    "form_max": 1.25,
+    "form_unit": "g",
+    "frequency": 3
+   },
+   {
+    "min": 3,
+    "max": 6,
+    "mg_min": 15,
+    "mg_max": 40,
+    "form_min": 0.75,
+    "form_max": 2,
+    "form_unit": "g",
+    "frequency": 3
+   }
+  ],
+  "frequency": "1日3回",
+  "note": "添付文書の年齢区分（チペピジンクエン酸塩としての1日量を3回に分割）。6歳以上は添付文書に小児用量の記載がないため対象範囲外。製剤量は添付文書の1日量剤形換算表による。",
+  "source": "アスベリン添付文書（ニプロ、2025年4月版）／ユーザー定義 2026-12-06"
+ },
+ {
+  "name": "アスベリン散10%",
+  "active": "チペピジンヒベンズ酸塩",
+  "form": "散剤",
+  "concentration": "10%（100mg/g）",
+  "mg_per_g": 100,
+  "rule_type": "weight",
+  "dose_basis": "per_day",
+  "dose_mg_per_kg_min": 1,
+  "dose_mg_per_kg_max": 2,
+  "frequency_min": 3,
+  "frequency_max": 3,
+  "frequency": "1日3回",
+  "max_mg_per_day": 60
+ },
+ {
+  "name": "アルダクトンA細粒10%",
+  "active": "スピロノラクトン",
+  "form": "細粒",
+  "concentration": "10%（100mg/g）",
+  "mg_per_g": 100,
+  "rule_type": "von_harnack",
+  "adult_mg_per_day_min": 50,
+  "adult_mg_per_day_max": 100,
+  "note": "小児用量は添付文書に規定がなく、Von Harnack換算表で成人量（スピロノラクトンとして1日50～100mg）から換算した目安。適応・症状により適宜増減。",
+  "source": "Von Harnack換算表（成人量は添付文書の通常成人用量）／ユーザー定義 2026-12-06"
+ },
+ {
+  "name": "アレグラドライシロップ5%",
+  "active": "フェキソフェナジン塩酸塩",
+  "form": "ドライシロップ",
+  "concentration": "5%（50mg/g）",
+  "mg_per_g": 50,
+  "rule_type": "age",
+  "age_rules": [
+   {
+    "min": 0.5,
+    "max": 2,
+    "mg": 15,
+    "g": 0.3
+   },
+   {
+    "min": 2,
+    "max": 12,
+    "mg": 30,
+    "g": 0.6
+   },
+   {
+    "min": 12,
+    "max": 999,
+    "mg": 60,
+    "g": 1.2
+   }
+  ],
+  "frequency": "1日2回",
+  "frequency_fixed": 2
+ },
+ {
+  "name": "イーケプラドライシロップ50%",
+  "active": "レベチラセタム",
+  "form": "ドライシロップ",
+  "concentration": "50%（500mg/g）",
+  "mg_per_g": 500,
+  "rule_type": "weight",
+  "dose_basis": "per_day",
+  "dose_mg_per_kg_min": 20,
+  "dose_mg_per_kg_max": 60,
+  "frequency_min": 2,
+  "frequency_max": 2,
+  "frequency": "1日2回",
+  "infant_age_years_max": 0.5,
+  "dose_mg_per_kg_min_infant": 14,
+  "dose_mg_per_kg_max_infant": 42,
+  "adult_weight_kg": 50,
+  "adult_mg_per_day_min": 1000,
+  "adult_mg_per_day_max": 3000,
+  "note": "生後6ヵ月以上は1日20mg/kg（通常量）～60mg/kgを超えない範囲。生後1ヵ月以上6ヵ月未満は1日14mg/kg～42mg/kg。増量は2週間以上の間隔をあけて行う。体重50kg以上は成人と同じ用法・用量（1日1000～3000mg）。いずれも1日2回に分割。",
+  "source": "イーケプラ添付文書の小児用量／ユーザー定義 2026-12-06"
+ },
+ {
+  "name": "インクレミンシロップ5%",
+  "active": "溶性ピロリン酸第二鉄",
+  "form": "シロップ",
+  "concentration": "5%",
+  "rule_type": "age",
+  "age_rules": [
+   {
+    "min": 0,
+    "max": 1,
+    "form_min": 2,
+    "form_max": 4,
+    "form_unit": "mL",
+    "frequency_min": 3,
+    "frequency_max": 4
+   },
+   {
+    "min": 1,
+    "max": 6,
+    "form_min": 3,
+    "form_max": 10,
+    "form_unit": "mL",
+    "frequency_min": 3,
+    "frequency_max": 4
+   },
+   {
+    "min": 6,
+    "max": 16,
+    "form_min": 10,
+    "form_max": 15,
+    "form_unit": "mL",
+    "frequency_min": 3,
+    "frequency_max": 4
+   }
+  ],
+  "frequency": "1日3～4回",
+  "note": "1日量を3～4回に分けて投与。年齢区分は添付文書の記載（1歳未満／1～5歳／6～15歳）による。製剤量（mL）で監査する。",
+  "source": "インクレミンシロップ添付文書／ユーザー定義 2026-12-06"
+ },
+ {
+  "name": "エビリファイ散1%",
+  "active": "アリピプラゾール",
+  "form": "散剤",
+  "concentration": "1%（10mg/g）",
+  "mg_per_g": 10,
+  "rule_type": "fixed",
+  "dose_mg_per_day_min": 1,
+  "dose_mg_per_day_max": 15,
+  "frequency_fixed": 1,
+  "frequency": "1日1回",
+  "note": "開始用量は1日1mg、維持用量は1日1～15mgを1日1回。増量幅は1日量として最大3mgとし、1日量は15mgを超えないこと。",
+  "source": "エビリファイ添付文書／ユーザー定義 2026-12-06"
+ },
+ {
+  "name": "オゼックス細粒小児用15%",
+  "active": "トスフロキサシントシル酸塩水和物",
+  "form": "細粒",
+  "concentration": "15%（150mg/g）",
+  "mg_per_g": 150,
+  "rule_type": "weight",
+  "dose_basis": "per_dose",
+  "dose_mg_per_kg_min": 6,
+  "dose_mg_per_kg_max": 6,
+  "frequency_min": 2,
+  "frequency_max": 2,
+  "frequency": "1回6mg/kgを1日2回",
+  "max_mg_per_dose": 180,
+  "max_mg_per_day": 360
+ },
+ {
+  "name": "オノンDS10%",
+  "active": "プランルカスト水和物",
+  "form": "ドライシロップ",
+  "concentration": "10%（100mg/g）",
+  "mg_per_g": 100,
+  "rule_type": "weight",
+  "dose_basis": "per_day",
+  "dose_mg_per_kg_min": 7,
+  "dose_mg_per_kg_max": 7,
+  "frequency_min": 2,
+  "frequency_max": 2,
+  "frequency": "1日2回（朝・就寝前）",
+  "max_mg_per_day": 450
+ },
+ {
+  "name": "ガスター散2%",
+  "active": "ファモチジン",
+  "form": "散剤",
+  "concentration": "2%（20mg/g）",
+  "mg_per_g": 20,
+  "rule_type": "von_harnack",
+  "adult_mg_per_day_min": 40,
+  "adult_mg_per_day_max": 40,
+  "note": "小児用量は添付文書に規定がなく、Von Harnack換算表で成人量（ファモチジンとして1日40mg）から換算した目安。",
+  "source": "Von Harnack換算表（成人量は添付文書の通常成人用量）／ユーザー定義 2026-12-06"
+ },
+ {
+  "name": "カロナール細粒20%",
+  "active": "アセトアミノフェン",
+  "form": "細粒",
+  "concentration": "20%（200mg/g）",
+  "mg_per_g": 200,
+  "rule_type": "weight",
+  "dose_basis": "per_dose",
+  "dose_mg_per_kg_min": 10,
+  "dose_mg_per_kg_max": 15,
+  "frequency_min": 3,
+  "frequency_max": 4,
+  "frequency": "1日3～4回（投与間隔4～6時間以上）",
+  "min_interval_hours": 4,
+  "max_mg_per_kg_per_day": 60,
+  "max_mg_per_day": 1500,
+  "max_mg_per_dose": 500
+ },
+ {
+  "name": "クラリスドライシロップ10%小児用100mg",
+  "active": "クラリスロマイシン",
+  "form": "ドライシロップ",
+  "concentration": "10%（100mg/g）",
+  "mg_per_g": 100,
+  "rule_type": "weight",
+  "dose_basis": "per_day",
+  "dose_mg_per_kg_min": 10,
+  "dose_mg_per_kg_max": 15,
+  "frequency_min": 2,
+  "frequency_max": 3,
+  "frequency": "1日10～15mg/kgを2～3回に分けて投与",
+  "max_mg_per_day": 400
+ },
+ {
+  "name": "クラリチンドライシロップ1%",
+  "active": "ロラタジン",
+  "form": "ドライシロップ",
+  "concentration": "1%（10mg/g）",
+  "mg_per_g": 10,
+  "rule_type": "age",
+  "age_rules": [
+   {
+    "min": 3,
+    "max": 7,
+    "mg": 5,
+    "g": 0.5,
+    "frequency": 1
+   },
+   {
+    "min": 7,
+    "max": 999,
+    "mg": 10,
+    "g": 1,
+    "frequency": 1
+   }
+  ],
+  "frequency": "1日1回",
+  "frequency_fixed": 1,
+  "note": "3歳以上7歳未満は1回5mg（ドライシロップ0.5g）、7歳以上は1回10mg（同1g）を1日1回。3歳未満は定義なし。",
+  "source": "クラリチン添付文書の小児用量／ユーザー定義 2026-12-06"
+ },
+ {
+  "name": "グルコン酸K細粒4mEq/g",
+  "active": "グルコン酸カリウム",
+  "form": "細粒",
+  "concentration": "4mEq/g（カリウム4mEq/g）",
+  "rule_type": "manual"
+ },
+ {
+  "name": "ザイザルシロップ0.05%",
+  "active": "レボセチリジン塩酸塩",
+  "form": "シロップ",
+  "concentration": "0.05%（0.5mg/mL）",
+  "mg_per_ml": 0.5,
+  "rule_type": "age",
+  "age_rules": [
+   {
+    "min": 0.5,
+    "max": 1,
+    "mg": 1.25,
+    "mL": 2.5,
+    "frequency": 1
+   },
+   {
+    "min": 1,
+    "max": 7,
+    "mg": 1.25,
+    "mL": 2.5,
+    "frequency": 2
+   },
+   {
+    "min": 7,
+    "max": 15,
+    "mg": 2.5,
+    "mL": 5,
+    "frequency": 2
+   }
+  ],
+  "frequency": "年齢により1～2回/日"
+ },
+ {
+  "name": "ザジテンドライシロップ0.1%",
+  "active": "ケトチフェンフマル酸塩",
+  "form": "ドライシロップ",
+  "concentration": "0.1%（1mg/g）",
+  "mg_per_g": 1,
+  "rule_type": "manual"
+ },
+ {
+  "name": "サワシリン細粒10%",
+  "active": "アモキシシリン水和物",
+  "form": "細粒",
+  "concentration": "10%（100mg/g）",
+  "mg_per_g": 100,
+  "rule_type": "weight",
+  "dose_basis": "per_day",
+  "dose_mg_per_kg_min": 20,
+  "dose_mg_per_kg_max": 40,
+  "frequency_min": 3,
+  "frequency_max": 4,
+  "frequency": "1日3～4回",
+  "max_mg_per_kg_per_day": 90
+ },
+ {
+  "name": "ジルテックドライシロップ1.25%",
+  "active": "セチリジン塩酸塩",
+  "form": "ドライシロップ",
+  "concentration": "1.25%（12.5mg/g）",
+  "mg_per_g": 12.5,
+  "rule_type": "manual"
+ },
+ {
+  "name": "ゼスラン小児用細粒0.6%",
+  "active": "メキタジン",
+  "form": "細粒",
+  "concentration": "0.6%（6mg/g）",
+  "mg_per_g": 6,
+  "rule_type": "weight",
+  "dose_basis": "per_dose",
+  "dose_mg_per_kg_min": 0.06,
+  "dose_mg_per_kg_max": 0.06,
+  "frequency_min": 2,
+  "frequency_max": 2,
+  "frequency": "アレルギー性鼻炎：1回0.06mg/kgを1日2回",
+  "indication": "アレルギー性鼻炎",
+  "min_age": 1,
+  "max_age": 16,
+  "source": "PMDA 添付文書（2026年4月1日更新）",
+  "note": "アレルギー性鼻炎の適応として自動監査。1回0.06mg/kg、1日2回を基準とする。"
+ },
+ {
+  "name": "セフゾン細粒小児用10%",
+  "active": "セフジニル",
+  "form": "細粒",
+  "concentration": "10%（100mg/g、力価）",
+  "mg_per_g": 100,
+  "rule_type": "weight",
+  "dose_basis": "per_day",
+  "dose_mg_per_kg_min": 9,
+  "dose_mg_per_kg_max": 18,
+  "frequency_min": 3,
+  "frequency_max": 3,
+  "frequency": "1日9～18mg（力価）/kgを3回に分割して経口投与",
+  "source": "PMDA 添付文書（2026年1月30日更新）",
+  "note": "年齢・症状に応じて適宜増減。感染症の適応、腎機能、アレルギー歴、抗菌薬適正使用を確認してください。"
+ },
+ {
+  "name": "セルシン散1%",
+  "active": "ジアゼパム",
+  "form": "散剤",
+  "concentration": "1%（10mg/g）",
+  "mg_per_g": 10,
+  "rule_type": "manual"
+ },
+ {
+  "name": "セルベックス細粒10%",
+  "active": "テプレノン",
+  "form": "細粒",
+  "concentration": "10%（100mg/g）",
+  "mg_per_g": 100,
+  "rule_type": "manual"
+ },
+ {
+  "name": "タベジール散0.1%",
+  "active": "クレマスチンフマル酸塩",
+  "form": "散剤",
+  "concentration": "0.1%（1mg/g）",
+  "mg_per_g": 1,
+  "rule_type": "manual"
+ },
+ {
+  "name": "タミフルドライシロップ3%",
+  "active": "オセルタミビルリン酸塩",
+  "form": "ドライシロップ",
+  "concentration": "3%（30mg/g）",
+  "mg_per_g": 30,
+  "rule_type": "weight",
+  "dose_basis": "per_dose",
+  "dose_mg_per_kg_min": 2,
+  "dose_mg_per_kg_max": 2,
+  "frequency_min": 2,
+  "frequency_max": 2,
+  "frequency": "治療：幼小児1回2mg/kgを1日2回、5日間",
+  "max_mg_per_dose": 75
+ },
+ {
+  "name": "テグレトール細粒50%",
+  "active": "カルバマゼピン",
+  "form": "細粒",
+  "concentration": "50%（500mg/g）",
+  "mg_per_g": 500,
+  "rule_type": "manual"
+ },
+ {
+  "name": "デパケンシロップ5%",
+  "active": "バルプロ酸ナトリウム",
+  "form": "シロップ",
+  "concentration": "5%（50mg/mL）",
+  "mg_per_ml": 50,
+  "rule_type": "manual"
+ },
+ {
+  "name": "デパケン細粒40%",
+  "active": "バルプロ酸ナトリウム",
+  "form": "細粒",
+  "concentration": "40%（400mg/g）",
+  "mg_per_g": 400,
+  "rule_type": "manual"
+ },
+ {
+  "name": "トランサミン散50%",
+  "active": "トラネキサム酸",
+  "form": "散剤",
+  "concentration": "50%（500mg/g）",
+  "mg_per_g": 500,
+  "rule_type": "manual"
+ },
+ {
+  "name": "ビオフェルミンR散",
+  "active": "耐性乳酸菌製剤",
+  "form": "散剤",
+  "concentration": "製剤規格による",
+  "rule_type": "manual"
+ },
+ {
+  "name": "ビオフェルミン散剤",
+  "active": "ビフィズス菌",
+  "form": "散剤",
+  "concentration": "製剤規格による",
+  "rule_type": "manual"
+ },
+ {
+  "name": "ビオフェルミン配合散",
+  "active": "乳酸菌・ビフィズス菌配合剤",
+  "form": "散剤",
+  "concentration": "配合剤",
+  "rule_type": "manual"
+ },
+ {
+  "name": "フェノバール散10%",
+  "active": "フェノバルビタール",
+  "form": "散剤",
+  "concentration": "10%（100mg/g）",
+  "mg_per_g": 100,
+  "rule_type": "manual"
+ },
+ {
+  "name": "フスコデ配合シロップ",
+  "active": "鎮咳配合剤",
+  "form": "シロップ",
+  "concentration": "配合剤",
+  "rule_type": "manual"
+ },
+ {
+  "name": "フロモックス小児用細粒100mg",
+  "active": "セフカペン ピボキシル塩酸塩水和物",
+  "form": "細粒",
+  "concentration": "100mg/g（10%）",
+  "mg_per_g": 100,
+  "rule_type": "weight",
+  "dose_basis": "per_dose",
+  "dose_mg_per_kg_min": 3,
+  "dose_mg_per_kg_max": 3,
+  "frequency_min": 3,
+  "frequency_max": 3,
+  "frequency": "1回3mg/kgを1日3回食後",
+  "max_mg_per_dose": 100,
+  "max_mg_per_day": 300
+ },
+ {
+  "name": "ベサコリン散5%",
+  "active": "ベタネコール塩化物",
+  "form": "散剤",
+  "concentration": "5%（50mg/g）",
+  "mg_per_g": 50,
+  "rule_type": "manual"
+ },
+ {
+  "name": "ペリアクチンシロップ0.04%",
+  "active": "シプロヘプタジン塩酸塩水和物",
+  "form": "シロップ",
+  "concentration": "0.04%（0.4mg/mL）",
+  "mg_per_ml": 0.4,
+  "rule_type": "manual"
+ },
+ {
+  "name": "ペリアクチン散1%",
+  "active": "シプロヘプタジン塩酸塩水和物",
+  "form": "散剤",
+  "concentration": "1%（10mg/g）",
+  "mg_per_g": 10,
+  "rule_type": "manual"
+ },
+ {
+  "name": "ベンザリン細粒1%",
+  "active": "ニトラゼパム",
+  "form": "細粒",
+  "concentration": "1%（10mg/g）",
+  "mg_per_g": 10,
+  "rule_type": "manual"
+ },
+ {
+  "name": "ホクナリンドライシロップ0.1%小児用",
+  "active": "ツロブテロール塩酸塩",
+  "form": "ドライシロップ",
+  "concentration": "0.1%（1mg/g）",
+  "mg_per_g": 1,
+  "rule_type": "manual"
+ },
+ {
+  "name": "ミヤBM細粒",
+  "active": "宮入菌",
+  "form": "細粒",
+  "concentration": "1g製剤",
+  "rule_type": "manual"
+ },
+ {
+  "name": "ムコダインDS50%",
+  "active": "L-カルボシステイン",
+  "form": "ドライシロップ",
+  "concentration": "50%（500mg/g）",
+  "mg_per_g": 500,
+  "rule_type": "weight",
+  "dose_basis": "per_day",
+  "dose_mg_per_kg_min": 20,
+  "dose_mg_per_kg_max": 30,
+  "frequency_min": 3,
+  "frequency_max": 3,
+  "frequency": "1日3回",
+  "max_mg_per_day": 1500
+ },
+ {
+  "name": "ムコダインシロップ5%",
+  "active": "L-カルボシステイン",
+  "form": "シロップ",
+  "concentration": "5%（50mg/mL）",
+  "mg_per_ml": 50,
+  "rule_type": "manual"
+ },
+ {
+  "name": "メイアクトMS小児用細粒10%",
+  "active": "セフジトレン ピボキシル",
+  "form": "細粒",
+  "concentration": "10%（100mg/g）",
+  "mg_per_g": 100,
+  "rule_type": "weight",
+  "dose_basis": "per_day",
+  "dose_mg_per_kg_min": 9,
+  "dose_mg_per_kg_max": 9,
+  "frequency_min": 3,
+  "frequency_max": 3,
+  "frequency": "1日9mg/kgを3回に分けて食後投与",
+  "max_mg_per_day": 300
+ },
+ {
+  "name": "メジコン散10%",
+  "active": "デキストロメトルファン臭化水素酸塩水和物",
+  "form": "散剤",
+  "concentration": "10%（100mg/g）",
+  "mg_per_g": 100,
+  "rule_type": "weight",
+  "dose_basis": "per_day",
+  "dose_mg_per_kg_min": 1,
+  "dose_mg_per_kg_max": 1.5,
+  "frequency_min": 3,
+  "frequency_max": 3,
+  "frequency": "1日1～1.5mg/kgを3回に分けて投与",
+  "max_mg_per_day": 60
+ },
+ {
+  "name": "メジコン配合シロップ",
+  "active": "デキストロメトルファン配合剤",
+  "form": "シロップ",
+  "concentration": "配合シロップ",
+  "rule_type": "manual"
+ },
+ {
+  "name": "メプチンドライシロップ0.005%",
+  "active": "プロカテロール塩酸塩水和物",
+  "form": "ドライシロップ",
+  "concentration": "0.005%（0.05mg/g）",
+  "mg_per_g": 0.05,
+  "rule_type": "weight",
+  "dose_basis": "per_dose",
+  "dose_mg_per_kg_min": 0.025,
+  "dose_mg_per_kg_max": 0.025,
+  "frequency_min": 2,
+  "frequency_max": 3,
+  "frequency": "6歳未満：1回0.025mg/kgを1日2～3回相当"
+ },
+ {
+  "name": "ラシックス細粒4%",
+  "active": "フロセミド",
+  "form": "細粒",
+  "concentration": "4%（40mg/g）",
+  "mg_per_g": 40,
+  "rule_type": "manual"
+ },
+ {
+  "name": "リザベンドライシロップ5%",
+  "active": "トラニラスト",
+  "form": "ドライシロップ",
+  "concentration": "5%（50mg/g）",
+  "mg_per_g": 50,
+  "rule_type": "manual"
+ },
+ {
+  "name": "リスパダール細粒1%",
+  "active": "リスペリドン",
+  "form": "細粒",
+  "concentration": "1%（10mg/g）",
+  "mg_per_g": 10,
+  "rule_type": "manual"
+ },
+ {
+  "name": "ワイドシリン細粒20%",
+  "active": "アモキシシリン水和物",
+  "form": "細粒",
+  "concentration": "20%（200mg/g）",
+  "mg_per_g": 200,
+  "rule_type": "weight",
+  "dose_basis": "per_day",
+  "dose_mg_per_kg_min": 20,
+  "dose_mg_per_kg_max": 40,
+  "frequency_min": 3,
+  "frequency_max": 4,
+  "frequency": "1日3～4回",
+  "max_mg_per_kg_per_day": 90
+ },
+ {
+  "name": "酸化マグネシウム細粒83%「ヨシダ」",
+  "active": "酸化マグネシウム",
+  "form": "細粒",
+  "concentration": "83%（833mg/g）",
+  "mg_per_g": 833,
+  "rule_type": "manual",
+  "note": "先発品のない後発品のため製品名をそのまま登録。"
+ },
+ {
+  "name": "小児用ムコソルバンDS1.5%",
+  "active": "アンブロキソール塩酸塩",
+  "form": "ドライシロップ",
+  "concentration": "1.5%（15mg/g）",
+  "mg_per_g": 15,
+  "rule_type": "weight",
+  "dose_basis": "per_day",
+  "dose_mg_per_kg_min": 0.9,
+  "dose_mg_per_kg_max": 0.9,
+  "frequency_min": 3,
+  "frequency_max": 3,
+  "frequency": "1日0.9mg/kgを3回に分けて投与",
+  "max_mg_per_day": 45
+ }
+]
