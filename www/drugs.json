@@ -326,7 +326,15 @@
   "active": "グルコン酸カリウム",
   "form": "細粒",
   "concentration": "4mEq/g（カリウム4mEq/g）",
-  "rule_type": "manual"
+  "rule_type": "von_harnack",
+  "adult_form_per_day_min": 7.5,
+  "adult_form_per_day_max": 10,
+  "form_unit": "g",
+  "frequency_min": 3,
+  "frequency_max": 4,
+  "frequency": "1日3～4回",
+  "note": "小児用量は添付文書に規定がなく、成人量を基準にVon Harnack換算した目安。添付文書の通常用量は1回カリウム10mEq相当量（細粒2.5g）を1日3～4回（1日量7.5～10g）。製剤量（g）で監査する。",
+  "source": "PMDA電子添文 グルコンサンK細粒4mEq/g（2024年7月改訂 第3版）https://www.pmda.go.jp/PmdaSearch/iyakuDetail/480866_3229007C1032_3_04 ／ ユーザー指示 2026-12-19"
  },
  {
   "name": "ザイザルシロップ0.05%",
@@ -366,7 +374,15 @@
   "form": "ドライシロップ",
   "concentration": "0.1%（1mg/g）",
   "mg_per_g": 1,
-  "rule_type": "manual"
+  "rule_type": "weight",
+  "dose_basis": "per_day",
+  "dose_mg_per_kg_min": 0.06,
+  "dose_mg_per_kg_max": 0.06,
+  "frequency_min": 2,
+  "frequency_max": 2,
+  "frequency": "1日2回（朝食後・就寝前）",
+  "note": "添付文書の小児用量：1日量0.06g/kg（ケトチフェンとして0.06mg/kg）を1日2回に分割。標準投与量（1日量）：6カ月以上3歳未満0.8g、3歳以上7歳未満1.2g、7歳以上2.0g。1歳未満は体重・症状を考慮して適宜決定。",
+  "source": "PMDA電子添文 ザジテンドライシロップ0.1%（2024年7月改訂 第2版）https://www.pmda.go.jp/PmdaSearch/iyakuDetail/480866_4490003R1228_2_07 ／ ユーザー指示 2026-12-19"
  },
  {
   "name": "サワシリン細粒10%",
@@ -389,7 +405,33 @@
   "form": "ドライシロップ",
   "concentration": "1.25%（12.5mg/g）",
   "mg_per_g": 12.5,
-  "rule_type": "manual"
+  "rule_type": "age",
+  "frequency": "1日2回（朝食後・就寝前）",
+  "age_rules": [
+   {
+    "min": 2,
+    "max": 7,
+    "mg": 2.5,
+    "g": 0.2,
+    "frequency": 2
+   },
+   {
+    "min": 7,
+    "max": 15,
+    "mg": 5,
+    "g": 0.4,
+    "frequency": 2
+   },
+   {
+    "min": 15,
+    "max": 999,
+    "mg": 10,
+    "g": 0.8,
+    "frequency": 1
+   }
+  ],
+  "note": "添付文書の小児用量：2歳以上7歳未満は1回2.5mg（0.2g）を1日2回、7歳以上15歳未満は1回5mg（0.4g）を1日2回。成人（15歳以上目安）は1回10mgを1日1回就寝前、最高1日20mg。2歳未満は臨床試験未実施。",
+  "source": "PMDA電子添文 ジルテックドライシロップ1.25%（2025年1月改訂 第3版）https://www.pmda.go.jp/PmdaSearch/iyakuDetail/820110_4490020R1027_1_12 ／ ユーザー指示 2026-12-19"
  },
  {
   "name": "ゼスラン小児用細粒0.6%",
@@ -432,7 +474,59 @@
   "form": "散剤",
   "concentration": "1%（10mg/g）",
   "mg_per_g": 10,
-  "rule_type": "manual"
+  "rule_type": "indications",
+  "indications": [
+   {
+    "name": "不安・緊張・抑うつ等（神経症・うつ病・心身症）",
+    "rule_type": "age",
+    "frequency": "1日1～3回（小児）",
+    "age_rules": [
+     {
+      "min": 0,
+      "max": 4,
+      "mg_min": 1,
+      "mg_max": 5,
+      "frequency": 3
+     },
+     {
+      "min": 4,
+      "max": 13,
+      "mg_min": 2,
+      "mg_max": 10,
+      "frequency": 3
+     },
+     {
+      "min": 13,
+      "max": 999,
+      "mg_min": 4,
+      "mg_max": 15,
+      "frequency": 4
+     }
+    ],
+    "note": "添付文書の小児用量：3歳以下は1日量1～5mg、4～12歳は1日量2～10mgを1～3回に分割。成人は1回2～5mgを1日2～4回（外来患者は原則1日15mg以内）。1回量目安は最大分割回数で換算した参考値。"
+   },
+   {
+    "name": "筋痙攣",
+    "rule_type": "von_harnack",
+    "adult_mg_per_day_min": 6,
+    "adult_mg_per_day_max": 40,
+    "frequency_min": 3,
+    "frequency_max": 4,
+    "frequency": "1日3～4回",
+    "note": "小児用量は添付文書に規定がなく、成人量を基準にVon Harnack換算した目安。成人量は1回2～10mgを1日3～4回（1日量6～40mg）。"
+   },
+   {
+    "name": "麻酔前投薬",
+    "rule_type": "von_harnack",
+    "adult_mg_per_day_min": 5,
+    "adult_mg_per_day_max": 10,
+    "frequency_min": 1,
+    "frequency_max": 1,
+    "frequency": "就寝前または手術前に1回",
+    "note": "小児用量は添付文書に規定がなく、成人量を基準にVon Harnack換算した目安。成人量は1回5～10mgを就寝前または手術前に投与。"
+   }
+  ],
+  "source": "PMDA電子添文 セルシン散1%（2025年11月改訂 第4版）https://www.pmda.go.jp/PmdaSearch/iyakuDetail/400061_1124017B1129_2_10 ／ ユーザー指示 2026-12-19"
  },
  {
   "name": "セルベックス細粒10%",
@@ -440,7 +534,14 @@
   "form": "細粒",
   "concentration": "10%（100mg/g）",
   "mg_per_g": 100,
-  "rule_type": "manual"
+  "rule_type": "von_harnack",
+  "adult_mg_per_day_min": 150,
+  "adult_mg_per_day_max": 150,
+  "frequency_min": 3,
+  "frequency_max": 3,
+  "frequency": "1日3回食後",
+  "note": "小児用量は添付文書に規定がなく、成人量を基準にVon Harnack換算した目安。成人量はテプレノンとして1日150mg（細粒1.5g）を1日3回に分割。",
+  "source": "PMDA電子添文 セルベックス細粒10%（2023年12月改訂 第2版）https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/170033_2329012C1026_1_17 ／ ユーザー指示 2026-12-19"
  },
  {
   "name": "タベジール散0.1%",
@@ -448,7 +549,14 @@
   "form": "散剤",
   "concentration": "0.1%（1mg/g）",
   "mg_per_g": 1,
-  "rule_type": "manual"
+  "rule_type": "von_harnack",
+  "adult_mg_per_day_min": 2,
+  "adult_mg_per_day_max": 2,
+  "frequency_min": 2,
+  "frequency_max": 2,
+  "frequency": "1日2回（朝・晩）",
+  "note": "小児用量は添付文書に規定がなく、成人量を基準にVon Harnack換算した目安。成人量はクレマスチンとして1日2mg（散2g）を朝晩2回に分割。",
+  "source": "PMDA電子添文 タベジール散0.1%（2023年2月改訂 第1版）https://www.info.pmda.go.jp/go/pack/4419008B1073_3_04/?view=body&lang=ja ／ ユーザー指示 2026-12-19"
  },
  {
   "name": "タミフルドライシロップ3%",
@@ -471,7 +579,36 @@
   "form": "細粒",
   "concentration": "50%（500mg/g）",
   "mg_per_g": 500,
-  "rule_type": "manual"
+  "rule_type": "indications",
+  "indications": [
+   {
+    "name": "てんかん関連",
+    "rule_type": "fixed",
+    "dose_mg_per_day_min": 100,
+    "dose_mg_per_day_max": 600,
+    "frequency": "分割投与",
+    "note": "添付文書の小児用量：年齢・症状に応じて通常1日100～600mgを分割投与。成人は最初1日200～400mgを1～2回に分割し通常1日600mgまで増量、症状により1日1,200mgまで。"
+   },
+   {
+    "name": "躁病・躁うつ病の躁状態・統合失調症の興奮状態",
+    "rule_type": "von_harnack",
+    "adult_mg_per_day_min": 200,
+    "adult_mg_per_day_max": 1200,
+    "frequency_min": 1,
+    "frequency_max": 2,
+    "frequency": "1日1～2回から開始",
+    "note": "小児用量は添付文書に規定がなく、成人量を基準にVon Harnack換算した目安。成人量は最初1日200～400mgを1～2回に分割し、通常1日600mg、症状により1日1,200mgまで。"
+   },
+   {
+    "name": "三叉神経痛",
+    "rule_type": "von_harnack",
+    "adult_mg_per_day_min": 200,
+    "adult_mg_per_day_max": 800,
+    "frequency": "分割投与",
+    "note": "小児は年齢・症状に応じて適宜減量とされ具体量の規定がないため、成人量（最初1日200～400mg、通常1日600mgまで、症状により1日800mgまで）を基準にVon Harnack換算した目安。"
+   }
+  ],
+  "source": "PMDA電子添文 テグレトール細粒50%（2026年3月改訂 第3版）https://www.info.pmda.go.jp/go/pack/1139002C1082_3_08/1139002C1082_3_08?view=body&lang=ja ／ ユーザー指示 2026-12-19"
  },
  {
   "name": "デパケンシロップ5%",
@@ -479,7 +616,30 @@
   "form": "シロップ",
   "concentration": "5%（50mg/mL）",
   "mg_per_ml": 50,
-  "rule_type": "manual"
+  "rule_type": "indications",
+  "indications": [
+   {
+    "name": "てんかん・躁状態",
+    "rule_type": "von_harnack",
+    "adult_mg_per_day_min": 400,
+    "adult_mg_per_day_max": 1200,
+    "frequency_min": 2,
+    "frequency_max": 3,
+    "frequency": "1日2～3回",
+    "note": "小児用量は添付文書に規定がなく、成人量を基準にVon Harnack換算した目安。通常用量（成人）は1日量400～1,200mgを1日2～3回に分割。"
+   },
+   {
+    "name": "片頭痛発作の発症抑制",
+    "rule_type": "von_harnack",
+    "adult_mg_per_day_min": 400,
+    "adult_mg_per_day_max": 800,
+    "frequency_min": 2,
+    "frequency_max": 3,
+    "frequency": "1日2～3回",
+    "note": "小児用量は添付文書に規定がなく、成人量を基準にVon Harnack換算した目安。通常用量（成人）は1日量400～800mgを1日2～3回に分割、1日1,000mgを超えない。"
+   }
+  ],
+  "source": "PMDA電子添文 デパケンシロップ5%（2026年3月改訂 第7版）https://www.pmda.go.jp/PmdaSearch/iyakuDetail/581120_1139004Q1100_2_03 ／ ユーザー指示 2026-12-19"
  },
  {
   "name": "デパケン細粒40%",
@@ -487,7 +647,30 @@
   "form": "細粒",
   "concentration": "40%（400mg/g）",
   "mg_per_g": 400,
-  "rule_type": "manual"
+  "rule_type": "indications",
+  "indications": [
+   {
+    "name": "てんかん・躁状態",
+    "rule_type": "von_harnack",
+    "adult_mg_per_day_min": 400,
+    "adult_mg_per_day_max": 1200,
+    "frequency_min": 2,
+    "frequency_max": 3,
+    "frequency": "1日2～3回",
+    "note": "小児用量は添付文書に規定がなく、成人量を基準にVon Harnack換算した目安。通常用量（成人）は1日量400～1,200mgを1日2～3回に分割。"
+   },
+   {
+    "name": "片頭痛発作の発症抑制",
+    "rule_type": "von_harnack",
+    "adult_mg_per_day_min": 400,
+    "adult_mg_per_day_max": 800,
+    "frequency_min": 2,
+    "frequency_max": 3,
+    "frequency": "1日2～3回",
+    "note": "小児用量は添付文書に規定がなく、成人量を基準にVon Harnack換算した目安。通常用量（成人）は1日量400～800mgを1日2～3回に分割、1日1,000mgを超えない。"
+   }
+  ],
+  "source": "PMDA電子添文 デパケン細粒40%（2026年3月改訂 第7版）https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/581120_1139004C2061_1_01 ／ ユーザー指示 2026-12-19"
  },
  {
   "name": "トランサミン散50%",
@@ -495,28 +678,59 @@
   "form": "散剤",
   "concentration": "50%（500mg/g）",
   "mg_per_g": 500,
-  "rule_type": "manual"
+  "rule_type": "von_harnack",
+  "adult_mg_per_day_min": 750,
+  "adult_mg_per_day_max": 2000,
+  "frequency_min": 3,
+  "frequency_max": 4,
+  "frequency": "1日3～4回",
+  "note": "小児用量は添付文書に規定がなく、成人量を基準にVon Harnack換算した目安。成人量はトラネキサム酸として1日750～2,000mgを3～4回に分割。",
+  "source": "PMDA電子添文 トランサミン散50%（2023年1月改訂 第1版）https://www.pmda.go.jp/PmdaSearch/iyakuDetail/430574_3327002B1027_2_07 ／ ユーザー指示 2026-12-19"
  },
  {
   "name": "ビオフェルミンR散",
   "active": "耐性乳酸菌製剤",
   "form": "散剤",
   "concentration": "製剤規格による",
-  "rule_type": "manual"
+  "rule_type": "von_harnack",
+  "adult_form_per_day_min": 3,
+  "adult_form_per_day_max": 3,
+  "form_unit": "g",
+  "frequency_min": 3,
+  "frequency_max": 3,
+  "frequency": "1日3回",
+  "note": "小児用量は添付文書に規定がなく、成人量を基準にVon Harnack換算した目安。成人量は1日3gを3回に分割。製剤量（g）で監査する。",
+  "source": "PMDA電子添文 ビオフェルミンR散（2023年10月改訂 第2版）https://www.pmda.go.jp/PmdaSearch/iyakuDetail/650006_2316004B1036_1_10 ／ ユーザー指示 2026-12-19"
  },
  {
   "name": "ビオフェルミン散剤",
   "active": "ビフィズス菌",
   "form": "散剤",
   "concentration": "製剤規格による",
-  "rule_type": "manual"
+  "rule_type": "von_harnack",
+  "adult_form_per_day_min": 3,
+  "adult_form_per_day_max": 6,
+  "form_unit": "g",
+  "frequency_min": 3,
+  "frequency_max": 3,
+  "frequency": "1日3回",
+  "note": "小児用量は添付文書に規定がなく、成人量を基準にVon Harnack換算した目安。成人量は1日3～6gを3回に分割。製剤量（g）で監査する。",
+  "source": "PMDA電子添文 ビオフェルミン散剤（2023年10月改訂 第2版）https://www.info.pmda.go.jp/go/pack/2316020B1027_1_03/2316020B1027_1_03?view=body&lang=ja ／ ユーザー指示 2026-12-19"
  },
  {
   "name": "ビオフェルミン配合散",
-  "active": "乳酸菌・ビフィズス菌配合剤",
+  "active": "ラクトミン・糖化菌配合剤",
   "form": "散剤",
   "concentration": "配合剤",
-  "rule_type": "manual"
+  "rule_type": "von_harnack",
+  "adult_form_per_day_min": 3,
+  "adult_form_per_day_max": 9,
+  "form_unit": "g",
+  "frequency_min": 3,
+  "frequency_max": 3,
+  "frequency": "1日3回",
+  "note": "小児用量は添付文書に規定がなく、成人量を基準にVon Harnack換算した目安。成人量は1日3～9gを3回に分割。製剤量（g）で監査する。1g中ラクトミン6mg＋糖化菌4mg。",
+  "source": "PMDA電子添文 ビオフェルミン配合散（2023年10月改訂 第2版）https://www.info.pmda.go.jp/go/pack/2316012A1132_1_09/2316012A1132_1_09?view=body&lang=ja ／ ユーザー指示 2026-12-19"
  },
  {
   "name": "フェノバール散10%",
@@ -524,14 +738,60 @@
   "form": "散剤",
   "concentration": "10%（100mg/g）",
   "mg_per_g": 100,
-  "rule_type": "manual"
+  "rule_type": "indications",
+  "indications": [
+   {
+    "name": "不眠症",
+    "rule_type": "von_harnack",
+    "adult_mg_per_day_min": 30,
+    "adult_mg_per_day_max": 200,
+    "frequency_min": 1,
+    "frequency_max": 1,
+    "frequency": "就寝前に1回",
+    "note": "小児用量は添付文書に規定がなく、成人量を基準にVon Harnack換算した目安。成人量は1回30～200mgを就寝前に投与。"
+   },
+   {
+    "name": "不安緊張状態の鎮静・てんかん発作等",
+    "rule_type": "von_harnack",
+    "adult_mg_per_day_min": 30,
+    "adult_mg_per_day_max": 200,
+    "frequency_min": 1,
+    "frequency_max": 4,
+    "frequency": "1日1～4回",
+    "note": "小児用量は添付文書に規定がなく、成人量を基準にVon Harnack換算した目安。成人量は1日30～200mgを1～4回に分割。"
+   }
+  ],
+  "source": "電子添文 フェノバール散10%（2026年12月改訂 第4版、JAPIC掲載）https://pins.japic.or.jp/pdf/newPINS/00057293.pdf ／ ユーザー指示 2026-12-19"
  },
  {
   "name": "フスコデ配合シロップ",
   "active": "鎮咳配合剤",
   "form": "シロップ",
   "concentration": "配合剤",
-  "rule_type": "manual"
+  "rule_type": "age",
+  "frequency": "1日3回",
+  "age_rules": [
+   {
+    "min": 12,
+    "max": 15,
+    "form_min": 6.67,
+    "form_max": 6.67,
+    "form_unit": "mL",
+    "frequency_min": 3,
+    "frequency_max": 3
+   },
+   {
+    "min": 15,
+    "max": 999,
+    "form_min": 10,
+    "form_max": 10,
+    "form_unit": "mL",
+    "frequency_min": 3,
+    "frequency_max": 3
+   }
+  ],
+  "note": "添付文書：成人1日10mLを3回に分割。12歳以上15歳未満は成人量の2/3（1日約6.7mL）。12歳未満は禁忌。製剤量（mL）で監査する。",
+  "source": "PMDA電子添文 フスコデ配合シロップ（2024年7月改訂 第2版）https://www.info.pmda.go.jp/go/pack/2229101F1060_2_10/2229101F1060_2_10?view=body&lang=ja ／ ユーザー指示 2026-12-19"
  },
  {
   "name": "フロモックス小児用細粒100mg",
@@ -555,7 +815,14 @@
   "form": "散剤",
   "concentration": "5%（50mg/g）",
   "mg_per_g": 50,
-  "rule_type": "manual"
+  "rule_type": "von_harnack",
+  "adult_mg_per_day_min": 30,
+  "adult_mg_per_day_max": 50,
+  "frequency_min": 3,
+  "frequency_max": 4,
+  "frequency": "1日3～4回",
+  "note": "小児用量は添付文書に規定がなく、成人量を基準にVon Harnack換算した目安。成人量はベタネコール塩化物として1日30～50mgを3～4回に分割。",
+  "source": "PMDA電子添文 ベサコリン散5%（2023年4月改訂 第2版）https://www.info.pmda.go.jp/go/pack/1231004B1067_3_01/1231004B1067_3_01?view=body&lang=ja ／ ユーザー指示 2026-12-19"
  },
  {
   "name": "ペリアクチンシロップ0.04%",
@@ -563,7 +830,40 @@
   "form": "シロップ",
   "concentration": "0.04%（0.4mg/mL）",
   "mg_per_ml": 0.4,
-  "rule_type": "manual"
+  "rule_type": "age",
+  "frequency": "1日1～3回",
+  "age_rules": [
+   {
+    "min": 2,
+    "max": 4,
+    "mg": 1.2,
+    "mL": 3,
+    "frequency": 3
+   },
+   {
+    "min": 4,
+    "max": 7,
+    "mg": 1.6,
+    "mL": 4,
+    "frequency": 3
+   },
+   {
+    "min": 7,
+    "max": 10,
+    "mg": 2.0,
+    "mL": 5,
+    "frequency": 3
+   },
+   {
+    "min": 10,
+    "max": 13,
+    "mg": 2.6,
+    "mL": 6.5,
+    "frequency": 3
+   }
+  ],
+  "note": "添付文書のAugsberger式による小児1回量例（2～3歳3mL、4～6歳4mL、7～9歳5mL、10～12歳6.5mL）を1日1～3回。1日量目安は3回分で換算。新生児・低出生体重児は禁忌。",
+  "source": "PMDA電子添文 ペリアクチンシロップ0.04%（2023年4月改訂 第1版）https://www.pmda.go.jp/PmdaSearch/iyakuDetail/530169_4419005Q1072_2_05 ／ ユーザー指示 2026-12-19"
  },
  {
   "name": "ペリアクチン散1%",
@@ -571,7 +871,14 @@
   "form": "散剤",
   "concentration": "1%（10mg/g）",
   "mg_per_g": 10,
-  "rule_type": "manual"
+  "rule_type": "von_harnack",
+  "adult_mg_per_day_min": 4,
+  "adult_mg_per_day_max": 12,
+  "frequency_min": 1,
+  "frequency_max": 3,
+  "frequency": "1日1～3回",
+  "note": "小児用量は添付文書に規定がなく、成人量を基準にVon Harnack換算した目安。散1%の添付文書に小児用量の記載なし。成人量は1回4mgを1日1～3回（1日量4～12mg）。",
+  "source": "PMDA電子添文 ペリアクチン散1%（2023年4月改訂 第1版）https://www.pmda.go.jp/PmdaSearch/iyakuDetail/530169_4419005B1045_2_05 ／ ユーザー指示 2026-12-19"
  },
  {
   "name": "ベンザリン細粒1%",
@@ -579,7 +886,38 @@
   "form": "細粒",
   "concentration": "1%（10mg/g）",
   "mg_per_g": 10,
-  "rule_type": "manual"
+  "rule_type": "indications",
+  "indications": [
+   {
+    "name": "不眠症",
+    "rule_type": "von_harnack",
+    "adult_mg_per_day_min": 5,
+    "adult_mg_per_day_max": 10,
+    "frequency_min": 1,
+    "frequency_max": 1,
+    "frequency": "就寝前に1回",
+    "note": "小児用量は添付文書に規定がなく、成人量を基準にVon Harnack換算した目安。成人量は1回5～10mgを就寝前に投与。"
+   },
+   {
+    "name": "麻酔前投薬",
+    "rule_type": "von_harnack",
+    "adult_mg_per_day_min": 5,
+    "adult_mg_per_day_max": 10,
+    "frequency_min": 1,
+    "frequency_max": 1,
+    "frequency": "就寝前または手術前に1回",
+    "note": "小児用量は添付文書に規定がなく、成人量を基準にVon Harnack換算した目安。成人量は1回5～10mgを就寝前または手術前に投与。"
+   },
+   {
+    "name": "てんかん（異型小発作群・焦点性発作）",
+    "rule_type": "fixed",
+    "dose_mg_per_day_min": 5,
+    "dose_mg_per_day_max": 15,
+    "frequency": "適宜分割投与",
+    "note": "添付文書：成人・小児とも1日5～15mgを適宜分割投与。"
+   }
+  ],
+  "source": "PMDA電子添文 ベンザリン細粒1%（2025年4月改訂 第3版）https://www.info.pmda.go.jp/go/pdf/672173_1124003C1092_3_05 ／ ユーザー指示 2026-12-19"
  },
  {
   "name": "ホクナリンドライシロップ0.1%小児用",
@@ -587,14 +925,30 @@
   "form": "ドライシロップ",
   "concentration": "0.1%（1mg/g）",
   "mg_per_g": 1,
-  "rule_type": "manual"
+  "rule_type": "weight",
+  "dose_basis": "per_day",
+  "dose_mg_per_kg_min": 0.04,
+  "dose_mg_per_kg_max": 0.04,
+  "frequency_min": 2,
+  "frequency_max": 2,
+  "frequency": "1日2回",
+  "note": "添付文書の小児用量：ドライシロップとして1日40mg/kg（ツロブテロール塩酸塩として0.04mg/kg）を2回に分割。標準投与量（1日量）：0.5～3歳未満0.25～0.5g、3～9歳未満0.5～1g、9～15歳1～2g。",
+  "source": "PMDA電子添文 ホクナリンドライシロップ0.1%小児用（2024年7月改訂 第3版）https://www.pmda.go.jp/PmdaSearch/iyakuDetail/671450_2259002F1065_5_02 ／ ユーザー指示 2026-12-19"
  },
  {
   "name": "ミヤBM細粒",
   "active": "宮入菌",
   "form": "細粒",
   "concentration": "1g製剤",
-  "rule_type": "manual"
+  "rule_type": "von_harnack",
+  "adult_form_per_day_min": 1.5,
+  "adult_form_per_day_max": 3,
+  "form_unit": "g",
+  "frequency_min": 3,
+  "frequency_max": 3,
+  "frequency": "1日3回",
+  "note": "小児用量は添付文書に規定がなく、成人量を基準にVon Harnack換算した目安。成人量は1日1.5～3gを3回に分割。製剤量（g）で監査する。",
+  "source": "PMDA電子添文 ミヤBM細粒（2022年11月改訂 第1版）https://www.info.pmda.go.jp/go/pack/2316009C1026_1_07/?view=body&lang=ja ／ ユーザー指示 2026-12-19"
  },
  {
   "name": "ムコダインDS50%",
@@ -617,7 +971,15 @@
   "form": "シロップ",
   "concentration": "5%（50mg/mL）",
   "mg_per_ml": 50,
-  "rule_type": "manual"
+  "rule_type": "weight",
+  "dose_basis": "per_day",
+  "dose_mg_per_kg_min": 30,
+  "dose_mg_per_kg_max": 30,
+  "frequency_min": 3,
+  "frequency_max": 3,
+  "frequency": "1日3回",
+  "note": "添付文書の幼・小児用量：体重kg当たりカルボシステインとして1日30mgを3回に分割（1回0.2mL/kg＝10mg/kg）。",
+  "source": "PMDA電子添文 ムコダインシロップ5%（2024年5月改訂 第2版）https://www.info.pmda.go.jp/go/pack/2233002Q1035_2_03/2233002Q1035_2_03?view=body&lang=ja ／ ユーザー指示 2026-12-19"
  },
  {
   "name": "メイアクトMS小児用細粒10%",
@@ -654,7 +1016,39 @@
   "active": "デキストロメトルファン配合剤",
   "form": "シロップ",
   "concentration": "配合シロップ",
-  "rule_type": "manual"
+  "rule_type": "age",
+  "frequency": "1日3～4回",
+  "age_rules": [
+   {
+    "min": 0.25,
+    "max": 8,
+    "form_min": 3,
+    "form_max": 8,
+    "form_unit": "mL",
+    "frequency_min": 3,
+    "frequency_max": 4
+   },
+   {
+    "min": 8,
+    "max": 15,
+    "form_min": 9,
+    "form_max": 16,
+    "form_unit": "mL",
+    "frequency_min": 3,
+    "frequency_max": 4
+   },
+   {
+    "min": 15,
+    "max": 999,
+    "form_min": 18,
+    "form_max": 24,
+    "form_unit": "mL",
+    "frequency_min": 3,
+    "frequency_max": 4
+   }
+  ],
+  "note": "添付文書の年齢区分（1日量）：3ヵ月～7歳は3～8mL、8～14歳は9～16mL、成人は18～24mLを3～4回に分割。製剤量（mL）で監査する。",
+  "source": "PMDA電子添文 メジコン配合シロップ（2022年10月改訂 第1版）https://www.info.pmda.go.jp/go/pack/2249106Q1066_2_05/2249106Q1066_2_05?view=body&lang=ja ／ ユーザー指示 2026-12-19"
  },
  {
   "name": "メプチンドライシロップ0.005%",
@@ -676,7 +1070,14 @@
   "form": "細粒",
   "concentration": "4%（40mg/g）",
   "mg_per_g": 40,
-  "rule_type": "manual"
+  "rule_type": "von_harnack",
+  "adult_mg_per_day_min": 40,
+  "adult_mg_per_day_max": 80,
+  "frequency_min": 1,
+  "frequency_max": 1,
+  "frequency": "1日1回",
+  "note": "小児用量は添付文書に規定がなく、成人量を基準にVon Harnack換算した目安。成人量はフロセミドとして1日1回40～80mg（細粒1～2g）。なお本剤は販売中止に伴い薬価基準から削除されており、確認した添付文書は2020年4月改訂（第19版）。現行版は未確認。",
+  "source": "添付文書 ラシックス細粒4%（2020年4月改訂 第19版）http://image.packageinsert.jp/pdf.php?yjcode=2139005C1064 ／ ユーザー指示 2026-12-19"
  },
  {
   "name": "リザベンドライシロップ5%",
@@ -684,7 +1085,15 @@
   "form": "ドライシロップ",
   "concentration": "5%（50mg/g）",
   "mg_per_g": 50,
-  "rule_type": "manual"
+  "rule_type": "weight",
+  "dose_basis": "per_day",
+  "dose_mg_per_kg_min": 5,
+  "dose_mg_per_kg_max": 5,
+  "frequency_min": 3,
+  "frequency_max": 3,
+  "frequency": "1日3回",
+  "note": "添付文書の小児用量：1日量0.1g/kg（トラニラストとして5mg/kg）を3回に分割。",
+  "source": "PMDA電子添文 リザベンドライシロップ5%（2026年7月改訂 第2版）https://www.pmda.go.jp/PmdaSearch/iyakuDetail/230034_4490002C1123_1_09 ／ ユーザー指示 2026-12-19"
  },
  {
   "name": "リスパダール細粒1%",
@@ -692,7 +1101,30 @@
   "form": "細粒",
   "concentration": "1%（10mg/g）",
   "mg_per_g": 10,
-  "rule_type": "manual"
+  "rule_type": "indications",
+  "indications": [
+   {
+    "name": "統合失調症",
+    "rule_type": "fixed",
+    "dose_mg_per_day_min": 2,
+    "dose_mg_per_day_max": 6,
+    "frequency_min": 2,
+    "frequency_max": 2,
+    "frequency": "原則1日2回",
+    "note": "添付文書（成人）：開始1回1mgを1日2回、維持量は通常1日2～6mgを原則1日2回に分割。1日量は12mgを超えない。"
+   },
+   {
+    "name": "小児期の自閉スペクトラム症に伴う易刺激性",
+    "rule_type": "fixed",
+    "dose_mg_per_day_min": 0.25,
+    "dose_mg_per_day_max": 3,
+    "frequency_min": 1,
+    "frequency_max": 2,
+    "frequency": "1日1回から開始し1日2回に分割",
+    "note": "添付文書の小児用量（原則5歳以上18歳未満）：体重15kg以上20kg未満は開始1日0.25mg、4日目より1日0.5mgを2回分割、上限1日1mg。体重20kg以上は開始1日0.5mg、4日目より1日1mgを2回分割、上限は20kg以上45kg未満で1日2.5mg、45kg以上で1日3mg。体重区分ごとの上限を必ず確認すること。"
+   }
+  ],
+  "source": "PMDA電子添文 リスパダール細粒1%（2025年1月改訂 第5版）https://www.info.pmda.go.jp/go/pack/1179038C1027_1_41/1179038C1027_1_41?view=body&lang=ja ／ ユーザー指示 2026-12-19"
  },
  {
   "name": "ワイドシリン細粒20%",
@@ -715,8 +1147,37 @@
   "form": "細粒",
   "concentration": "83%（833mg/g）",
   "mg_per_g": 833,
-  "rule_type": "manual",
-  "note": "先発品のない後発品のため製品名をそのまま登録。"
+  "rule_type": "indications",
+  "indications": [
+   {
+    "name": "制酸剤として",
+    "rule_type": "von_harnack",
+    "adult_mg_per_day_min": 500,
+    "adult_mg_per_day_max": 1000,
+    "frequency": "数回に分割",
+    "note": "小児用量は添付文書に規定がなく、成人量を基準にVon Harnack換算した目安。成人量は酸化マグネシウムとして1日0.5～1.0gを数回に分割。"
+   },
+   {
+    "name": "緩下剤として（便秘症）",
+    "rule_type": "von_harnack",
+    "adult_mg_per_day_min": 2000,
+    "adult_mg_per_day_max": 2000,
+    "frequency_min": 1,
+    "frequency_max": 3,
+    "frequency": "1日3回分割または就寝前1回",
+    "note": "小児用量は添付文書に規定がなく、成人量を基準にVon Harnack換算した目安。成人量は酸化マグネシウムとして1日2gを食前又は食後の3回に分割、又は就寝前に1回。"
+   },
+   {
+    "name": "尿路シュウ酸カルシウム結石の発生予防",
+    "rule_type": "von_harnack",
+    "adult_mg_per_day_min": 200,
+    "adult_mg_per_day_max": 600,
+    "frequency": "多量の水とともに",
+    "note": "小児用量は添付文書に規定がなく、成人量を基準にVon Harnack換算した目安。成人量は酸化マグネシウムとして1日0.2～0.6gを多量の水とともに投与。"
+   }
+  ],
+  "note": "先発品のない後発品のため製品名をそのまま登録。",
+  "source": "PMDA電子添文 酸化マグネシウム細粒83%「ヨシダ」（2026年9月改訂 第2版）https://www.info.pmda.go.jp/go/pack/2344009C1063_1_05/2344009C1063_1_05?view=body&lang=ja ／ ユーザー指示 2026-12-19"
  },
  {
   "name": "小児用ムコソルバンDS1.5%",
